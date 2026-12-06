@@ -19,7 +19,7 @@ status-website:
   baseUrl: /randevuo-status
   name: Randevuo Durum
   introTitle: "**Randevuo Durum** — randevuo.com.tr ve API'nin anlık erişilebilirliği."
-  introMessage: Bu sayfa GitHub Actions ile otomatik güncellenir. Kaynak depo: [randevuo-status](https://github.com/yunusarda-sudo/randevuo-status).
+  introMessage: "Bu sayfa GitHub Actions ile otomatik güncellenir. Kaynak depo: [randevuo-status](https://github.com/yunusarda-sudo/randevuo-status)."
   navbar:
     - title: Durum
       href: /
