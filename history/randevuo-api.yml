@@ -1,7 +1,7 @@
 url: https://api.randevuo.com.tr/health
-status: up
-code: 200
-responseTime: 819
-lastUpdated: 2026-12-26T02:51:00.710Z
+status: down
+code: 530
+responseTime: 47
+lastUpdated: 2026-12-26T13:28:22.930Z
 startTime: 2026-12-06T11:23:43.804Z
 generator: Upptime <https://github.com/upptime/upptime>
