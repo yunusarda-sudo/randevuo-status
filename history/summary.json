@@ -5,18 +5,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/randevuo.com.tr.ico",
     "slug": "randevuo",
     "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
-    "time": 654,
-    "timeDay": 469,
-    "timeWeek": 586,
-    "timeMonth": 654,
-    "timeYear": 654,
+    "uptime": "96.88%",
+    "uptimeDay": "35.35%",
+    "uptimeWeek": "90.76%",
+    "uptimeMonth": "96.88%",
+    "uptimeYear": "96.88%",
+    "time": 627,
+    "timeDay": 41,
+    "timeWeek": 478,
+    "timeMonth": 627,
+    "timeYear": 627,
     "dailyMinutesDown": {
-      "2026-12-26": 1
+      "2026-12-27": 299,
+      "2026-12-26": 632
     }
   },
   {
@@ -25,18 +26,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/api.randevuo.com.tr.ico",
     "slug": "randevuo-api",
     "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
-    "time": 598,
-    "timeDay": 433,
-    "timeWeek": 583,
-    "timeMonth": 598,
-    "timeYear": 598,
+    "uptime": "96.88%",
+    "uptimeDay": "35.37%",
+    "uptimeWeek": "90.77%",
+    "uptimeMonth": "96.88%",
+    "uptimeYear": "96.88%",
+    "time": 574,
+    "timeDay": 39,
+    "timeWeek": 519,
+    "timeMonth": 574,
+    "timeYear": 574,
     "dailyMinutesDown": {
-      "2026-12-26": 0
+      "2026-12-27": 299,
+      "2026-12-26": 632
     }
   },
   {
@@ -45,16 +47,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/randevuo.com.tr.ico",
     "slug": "sitemap",
     "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
-    "time": 441,
-    "timeDay": 373,
-    "timeWeek": 441,
-    "timeMonth": 441,
-    "timeYear": 441,
-    "dailyMinutesDown": {}
+    "uptime": "96.88%",
+    "uptimeDay": "35.39%",
+    "uptimeWeek": "90.77%",
+    "uptimeMonth": "96.88%",
+    "uptimeYear": "96.88%",
+    "time": 424,
+    "timeDay": 44,
+    "timeWeek": 392,
+    "timeMonth": 424,
+    "timeYear": 424,
+    "dailyMinutesDown": {
+      "2026-12-27": 299,
+      "2026-12-26": 631
+    }
   }
 ]
